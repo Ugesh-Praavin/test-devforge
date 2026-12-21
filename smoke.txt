@@ -1,1 +1,6 @@
-ready
+DevForge smoke test
+
+A quiet file, a simple start,
+One gentle check to test the heart.
+Through lines of code, a steady light,
+The build runs green, the diff is right.
