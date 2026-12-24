@@ -15,3 +15,7 @@ Run the test suite with `pytest`:
 ```bash
 pytest
 ```
+
+## Author
+
+Ugesh Praavin
